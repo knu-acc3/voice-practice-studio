@@ -1,6 +1,6 @@
 # Say It Again
 
-A frontend-only speaking practice studio for [Pollinations quest #20022](https://github.com/pollinations/pollinations/issues/20022). Record a short passage, listen, and opt into transcription and a practical next-step suggestion. A free handwritten example works before login. The word match is transcript-based and is not a pronunciation score.
+A frontend-only speaking practice studio for [Pollinations quest #20022](https://github.com/pollinations/pollinations/issues/20022). Record a short passage, listen, and opt into transcription and a practical next-step suggestion. Free text practice compares a typed or existing transcript against the passage without a microphone, login or API request. Word-by-word highlights show matches, omissions and extras. A live recording timer and the last six session scores help track practice; session history is in memory only. A free handwritten example also works before login. The word match is transcript-based and is not a pronunciation score.
 
 [![Made with pollinations.ai](https://raw.githubusercontent.com/pollinations/pollinations/main/packages/ui/src/brand/badge-made-with.svg)](https://pollinations.ai/?ref=badge)
 
